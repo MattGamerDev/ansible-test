@@ -1,0 +1,6 @@
+- name: starting playbook
+  hosts: all
+  tasks:
+    - name: Print debug message
+      debug:
+        msg: "Welcome matt in ansible automation platform dashboard"
